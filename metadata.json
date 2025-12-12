@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Ciclismo: Fuerza, Potencia y Velocidad",
+  "description": "Una simulación interactiva que demuestra la relación física entre la potencia aplicada, la fuerza de resistencia (gravedad y fricción) y la velocidad resultante en un escenario de ciclismo.",
+  "requestFramePermissions": []
+}
